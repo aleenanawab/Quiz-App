@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advanced Quiz App</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-indigo-500 to-purple-600 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white w-full max-w-xl p-6 rounded-2xl shadow-xl">
+
+    <h1 class="text-2xl font-bold text-center mb-4">JavaScript Quiz App</h1>
+
+    <!-- Progress -->
+    <div class="w-full bg-gray-200 rounded-full h-2 mb-4">
+      <div id="progressBar" class="bg-indigo-600 h-2 rounded-full" style="width: 0%"></div>
+    </div>
+
+    <!-- Timer -->
+    <div class="flex justify-between items-center mb-4">
+      <p class="text-sm text-gray-500">Time Left:</p>
+      <p id="timer" class="font-bold text-red-500">15</p>
+    </div>
+
+    <!-- Question -->
+    <h2 id="question" class="text-lg font-semibold mb-4"></h2>
+
+    <!-- Options -->
+    <div id="options" class="space-y-2"></div>
+
+    <!-- Next Button -->
+    <button id="nextBtn"
+      class="hidden mt-4 w-full bg-indigo-600 text-white py-2 rounded-lg hover:bg-indigo-700 transition">
+      Next Question
+    </button>
+
+    <!-- Result -->
+    <div id="result" class="hidden text-center mt-4">
+      <h2 class="text-xl font-bold mb-2"></h2>
+      <button id="restartBtn"
+        class="mt-2 bg-green-500 text-white px-4 py-2 rounded-lg hover:bg-green-600">
+        Restart Quiz
+      </button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
